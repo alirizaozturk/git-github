@@ -19,6 +19,9 @@ Kursun kalbi. Buradan sonraki her şey (PR, takım çalışması, rebase) branch
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[Branch İşlemleri]]
+- [[git merge]]
+- [[Merge Conflict Çözümü]]
+- [[git rebase]]
 
 ← Önceki: [[03_Geri Alma ve Geçmiş]] · → Sonraki: [[05_Stash, Tag ve .gitignore]]

@@ -20,6 +20,9 @@ Git yerelde çalışıyordu; bu modülde internete çıkıyor.
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[git push]]
+- [[git clone]]
+- [[git fetch]]
+- [[git pull]]
 
 ← Önceki: [[05_Stash, Tag ve .gitignore]] · → Sonraki: [[07_Takım Çalışması]]

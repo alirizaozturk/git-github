@@ -18,6 +18,7 @@ Kursun "neden" kısmı. Komut ezberinden önce Git'in ne işe yaradığı burada
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[Terminal Komutları]]
+- [[git config]]
 
 → Sonraki: [[02_Temel İş Akışı]]

@@ -25,6 +25,6 @@ Kural: bir kavram **ikinci kez** farklı bir derste karşına çıktığında no
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[Fast-Forward Merge]]
 
 ← Önceki: [[08_İleri Konular]] · → Sonraki: [[10_Komut Sözlüğü]]

@@ -19,6 +19,10 @@ Günlük Git'in %80'i bu modül: değişiklik yap → sahnele → commit'le.
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[git init]]
+- [[git status]]
+- [[git add]]
+- [[git commit]]
+- [[git log]]
 
 ← Önceki: [[01_Temeller]] · → Sonraki: [[03_Geri Alma ve Geçmiş]]

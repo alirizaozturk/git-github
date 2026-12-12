@@ -19,6 +19,10 @@ Git'i "güvenli" yapan modül. Buradaki komutlar karıştırıldığında veri k
 
 ## Notlar
 
-<!-- Not açtıkça buraya linkle -->
+- [[git diff]]
+- [[git restore]]
+- [[git checkout]]
+- [[git reset]]
+- [[git revert]]
 
 ← Önceki: [[02_Temel İş Akışı]] · → Sonraki: [[04_Dallanma ve Birleştirme]]
