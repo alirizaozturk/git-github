@@ -18,6 +18,8 @@ Kursun "neden" kısmı. Komut ezberinden önce Git'in ne işe yaradığı burada
 
 ## Notlar
 
+- [[Sürüm Kontrol Sistemi Nedir]]
+- [[Git Kurulumu]]
 - [[Terminal Komutları]]
 - [[git config]]
 

@@ -23,6 +23,7 @@ Günlük Git'in %80'i bu modül: değişiklik yap → sahnele → commit'le.
 - [[git status]]
 - [[git add]]
 - [[git commit]]
+- [[İyi Commit Mesajı]]
 - [[git log]]
 
 ← Önceki: [[01_Temeller]] · → Sonraki: [[03_Geri Alma ve Geçmiş]]

@@ -25,6 +25,14 @@ Kural: bir kavram **ikinci kez** farklı bir derste karşına çıktığında no
 
 ## Notlar
 
+- [[Üç Alan Modeli]]
+- [[HEAD]]
+- [[Commit SHA]]
+- [[Branch Nedir]]
 - [[Fast-Forward Merge]]
+- [[Reset vs Revert]]
+- [[Merge vs Rebase]]
+- [[Fetch vs Pull]]
+- [[Git vs GitHub]]
 
 ← Önceki: [[08_İleri Konular]] · → Sonraki: [[10_Komut Sözlüğü]]

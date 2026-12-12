@@ -24,5 +24,7 @@ Git'i "güvenli" yapan modül. Buradaki komutlar karıştırıldığında veri k
 - [[git checkout]]
 - [[git reset]]
 - [[git revert]]
+- [[git commit --amend]]
+- [[git reflog]]
 
 ← Önceki: [[02_Temel İş Akışı]] · → Sonraki: [[04_Dallanma ve Birleştirme]]

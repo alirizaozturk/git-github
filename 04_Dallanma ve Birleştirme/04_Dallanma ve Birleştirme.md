@@ -20,6 +20,7 @@ Kursun kalbi. Buradan sonraki her şey (PR, takım çalışması, rebase) branch
 ## Notlar
 
 - [[Branch İşlemleri]]
+- [[Branch Yönetimi]]
 - [[git merge]]
 - [[Merge Conflict Çözümü]]
 - [[git rebase]]

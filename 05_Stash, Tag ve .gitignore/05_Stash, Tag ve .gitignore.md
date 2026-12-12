@@ -18,6 +18,8 @@ Ana akışın yan araçları. Küçük ama günlük hayatta sürekli lazım olan
 ## Notlar
 
 - [[gitignore|.gitignore]]
+- [[git rm --cached]]
 - [[git stash]]
+- [[git tag]]
 
 ← Önceki: [[04_Dallanma ve Birleştirme]] · → Sonraki: [[06_Uzak Depolar ve GitHub]]
